@@ -28,6 +28,10 @@ fi
 alias :q='exit'
 alias :qa='exit'
 
+d() {
+    yt-dlp --cookies-from-browser firefox --extractor-args "generic:impersonate" $1
+}
+
 i() {
     if [ "$#" -eq 0 ]; then
         yay -Syu --sudoloop --removemake
@@ -59,3 +63,6 @@ export PATH="$HOME/.local/bin:$PATH"
 fpath=(~/.zsh/completions $fpath)
 autoload -U compinit
 compinit
+export PATH="$PATH:$HOME/.dotnet/tools"
+
+export PATH="$HOME/.cargo/bin:$PATH"

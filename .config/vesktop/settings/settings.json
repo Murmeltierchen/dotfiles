@@ -174,9 +174,6 @@
             "enabled": true,
             "toolbarDevMenu": false
         },
-        "ExpressionCloner": {
-            "enabled": true
-        },
         "F8Break": {
             "enabled": false
         },
@@ -506,9 +503,9 @@
         "ShikiCodeblocks": {
             "enabled": true,
             "theme": "https://cdn.jsdelivr.net/gh/shikijs/textmate-grammars-themes@bc5436518111d87ea58eb56d97b3f9bec30e6b83/packages/tm-themes/themes/github-dark.json",
-            "tryHljs": "SECONDARY",
             "useDevIcon": "GREYSCALE",
-            "bgOpacity": 100
+            "bgOpacity": 100,
+            "tryDiscordHighlighter": "SECONDARY"
         },
         "ShowAllMessageButtons": {
             "enabled": false
@@ -723,6 +720,12 @@
             "missingArt": "lastfmLogo",
             "showAlbumCover": true,
             "showLogo": true
+        },
+        "ExpressionManager": {
+            "enabled": true
+        },
+        "BetterYouTubeEmbeds": {
+            "enabled": true
         }
     },
     "uiElements": {
@@ -739,7 +742,8 @@
         "authenticated": false,
         "url": "https://api.vencord.dev/",
         "settingsSync": false,
-        "settingsSyncVersion": 1784223622696
+        "settingsSyncVersion": 1795459890853
     },
-    "windowsMaterial": "none"
+    "windowsMaterial": "none",
+    "nativeTitleBar": false
 }

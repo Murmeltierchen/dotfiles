@@ -28,6 +28,8 @@ fi
 alias :q='exit'
 alias :qa='exit'
 
+alias s='kitten ssh'
+
 d() {
     yt-dlp --cookies-from-browser firefox --extractor-args "generic:impersonate" $1
 }
